@@ -1,4 +1,4 @@
-# Running Proton
+# How To
 
 ### Downloading
 You can download any proton throught the steam officialy, generally it will be stored in ``/home/user/.steam/steam/steamapps/common/Proton...``
