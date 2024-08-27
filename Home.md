@@ -2,7 +2,7 @@
 
 ### Tutorials
 - [Firsts Steps](https://github.com/LeandroTheDev/protify/wiki/First-Steps)
-- [Running Proton]()
+- [Running Proton](https://github.com/LeandroTheDev/protify/wiki/Running-Proton)
 - [Running Proton GE]()
 - [Installing .exe]()
 - [Installing iso]()
