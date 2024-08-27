@@ -5,6 +5,5 @@
 - [Running Proton](https://github.com/LeandroTheDev/protify/wiki/Running-Proton)
 - [Installing .exe]()
 - [Installing iso]()
-- [Using winetricks into prefix]()
 - [Using runtimes]()
 - [Enabling steam EAC for the prefix]()
