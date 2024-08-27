@@ -1,7 +1,7 @@
 # Protify Wiki
 
 ### Tutorials
-- [Firsts Steps]()
+- [Firsts Steps](https://github.com/LeandroTheDev/protify/wiki/First-Steps)
 - [Running Proton]()
 - [Running Proton GE]()
 - [Installing .exe]()
