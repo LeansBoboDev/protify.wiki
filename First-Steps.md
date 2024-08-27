@@ -16,6 +16,8 @@ The first thing you will view is:
 - Black: Features not implemented yet
 
 ### After adding item
+Consider checking the [Running Proton](https://github.com/LeandroTheDev/protify/wiki/Running-Proton) to view how to add a game using proton
+
 ![Sem título](https://github.com/user-attachments/assets/34fbd272-87ae-49eb-a972-b292e89ff443)
 - Red: Play the item, generate the command for opening the item
 - Green: Edit the item, you can change how the command will be generated, basically the same as add
