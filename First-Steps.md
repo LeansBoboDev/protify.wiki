@@ -16,4 +16,9 @@ The first thing you will view is:
 - Black: Features not implemented yet
 
 ### After adding item
-To do
+![Sem título](https://github.com/user-attachments/assets/34fbd272-87ae-49eb-a972-b292e89ff443)
+- Red: Play the item, generate the command for opening the item
+- Green: Edit the item, you can change how the command will be generated, basically the same as add
+- Blue: Install dependencies, you can install libraries as vcruntime, .NET, etc
+- Black: Add a file or dll inside the windows folder to it can be loaded
+- Dark Green: Opens the winetricks inside the item prefix folder
