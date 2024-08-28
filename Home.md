@@ -3,7 +3,7 @@
 ### Tutorials
 - [Firsts Steps](https://github.com/LeandroTheDev/protify/wiki/First-Steps)
 - [Running Proton](https://github.com/LeandroTheDev/protify/wiki/Running-Proton)
-- [Installing .exe]()
-- [Installing iso]()
+- [Installing .exe]() (Youtube)
+- [Installing iso]() (Youtube)
 - [Using runtimes]()
 - [Enabling steam EAC for the prefix]()
